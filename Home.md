@@ -109,8 +109,6 @@ UNTIL (
 ) 
 ```
 
-sw.sdl.execute(sdl)
-
 For more in-depth information, refer to the [SDL Guide](https://github.com/kafm/swarmist/wiki/SDL-Guide).
 
 ### Hybrid usage
