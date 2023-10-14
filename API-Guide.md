@@ -8,9 +8,6 @@ A search strategy can be created with the following:
 st = sw.strategy()
 ```
 
-Then, parameters, initialization method, topology and the update pipeline can be specified.
-TODO
-
 ### Parameters
 
 A parameter can be defined using the following:
