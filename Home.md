@@ -29,17 +29,7 @@ To perform a search operation in Swarmist, the search space, search strategy, an
 
 ### Using the API
 
-The API provides a set of functions that facilitates the building of metaheuristics in a Python environment. At an higher level, with the API, the search operation can be performed using the following:
-
-```python
-sw.search(
-    sw.{minimize|maximize}({objetive function}, Bounds(min=[upper bounds], max=[lower bounds]), {dimensions}), 
-    sw.until({termination criteria}), 
-    sw.using({search strategy})
-)
-```
-
-Below is an example of the usage of the API to build the Particle Swarm Optimization (PSO) algorithm to solve the sphere function:
+The API provides a set of functions that facilitates the building of metaheuristics in a Python environment. Below is an example of the usage of the API to build the Particle Swarm Optimization (PSO) algorithm to solve the sphere function:
 
 ```python
 import swarmist as sw
